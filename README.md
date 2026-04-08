@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Test Cases: Yandex Passport Login sahifasi
 
 **Feature:** Authentication  
@@ -172,3 +173,7 @@
 | TC-05 | Bo‘sh login validation                 | negative   | High      |
 | TC-06 | Invalid login formatlari validation    | negative   | High      |
 | TC-07 | Positive login flow (password step)    | regression | Critical  |
+=======
+# yandex-passport-login-automation
+aqa
+>>>>>>> 8629bc4df2da98ca98bb7a0a1b59396e8fb371fd
